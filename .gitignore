@@ -1,0 +1,12 @@
+# Ignore the Spark working directories
+spark/
+spark-warehouse/
+
+# Ignore the test script
+test_spark.py
+
+# Optional: ignore environment or system files if any
+__pycache__/
+*.pyc
+*.ipynb_checkpoints/
+.env
